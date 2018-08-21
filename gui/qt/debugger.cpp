@@ -3027,6 +3027,12 @@ void MainWindow::stepUntilRet() {
     debugStep(DBG_UNTIL_RET);
 }
 
+void MainWindow::runUntil(uint32_t addr) {
+    m_runUntilAddr = addr;
+    debugToggle();
+    debugStep(DBG_RUN_UNTIL);
+}
+
 //------------------------------------------------
 // Other Functions
 //------------------------------------------------

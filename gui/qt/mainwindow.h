@@ -369,6 +369,7 @@ private:
     void stepNext();
     void stepOut();
     void stepUntilRet();
+    void runUntil(uint32_t addr);
 
     // os view
     void osUpdate();
